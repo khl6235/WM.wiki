@@ -26,7 +26,7 @@
 
 ### ERD
 
-![image](https://user-images.githubusercontent.com/41534832/102562952-8ff43200-411b-11eb-92bb-50729ae943b8.png)
+![image](https://user-images.githubusercontent.com/41534832/102584572-1162b900-414a-11eb-8e65-72948d70a685.png)
 
 ---
 
