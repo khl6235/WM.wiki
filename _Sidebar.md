@@ -1,4 +1,4 @@
-- [Home] ()
+- [Home](https://github.com/khl6235/WM/wiki)
 
 - Daily
 
