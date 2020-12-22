@@ -3,3 +3,4 @@
 - Daily
 
   - [12/21](https://github.com/khl6235/WM/wiki/12.21)
+  - [12/22](https://github.com/khl6235/WM/wiki/12.22)
