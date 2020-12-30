@@ -29,8 +29,7 @@
 
 #### STACK
 
-- Spring Framework
-- MySQL
+- Spring Framework(+Mybatis+MySQL)
 - React
 
 ---
