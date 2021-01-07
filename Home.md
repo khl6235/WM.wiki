@@ -37,7 +37,7 @@
 
 ### ERD
 
-![image](https://user-images.githubusercontent.com/41534832/102584572-1162b900-414a-11eb-8e65-72948d70a685.png)
+![image](https://user-images.githubusercontent.com/41534832/103852308-f4892800-50ee-11eb-881f-47081fae0471.png)
 
 ---
 
